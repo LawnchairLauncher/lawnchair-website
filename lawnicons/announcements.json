@@ -1,12 +1,4 @@
 {
   "version": 2,
-  "announcements": [
-    {
-      "title": "Lawnicons Feedback",
-      "description": "Quick survey.",
-      "icon": "ic_feedback",
-      "url": "https://forms.gle/DLiBCVUtLz99GJzH9",
-      "location": "home"
-    }
-  ]
+  "announcements": []
 }
