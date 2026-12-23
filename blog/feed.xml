@@ -40,5 +40,13 @@
       <description>Let's talk about the year's progress and a sneak peek on Lawnchair 16.</description>
       <pubDate>Tue, 30 Dec 2025 00:00:00 GMT</pubDate>
     </item>
+
+    <item>
+      <title>Lawnchair 16: Expressively redesigned</title>
+      <link>https://lawnchair.app/blog/lawnstate-16/</link>
+      <guid>https://lawnchair.app/blog/lawnstate-16/</guid>
+      <description>There's a lot to unpack in this release</description>
+      <pubDate>Tue, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
   </channel>
 </rss>
