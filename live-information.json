@@ -2,9 +2,15 @@
   "version": 1,
   "announcements": [
     {
+      "text": "Lawnchair 16 Beta 1 is here!",
+      "url": "https://lawnchair.app/blog/lawnchair-16/",
+      "active": false,
+      "test": false
+    },
+    {
       "text": "Get a sneak peek at the future: a first look at Lawnchair 16.",
       "url": "https://lawnchair.app/blog/lawnstate-2025-reflection/",
-      "active": true,
+      "active": false,
       "test": false
     },
     {
