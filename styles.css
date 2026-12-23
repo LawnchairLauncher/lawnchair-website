@@ -414,6 +414,7 @@ main>*:not(:first-child) {
   color: var(--lawnchair-green-on-color-container);
   --md-state-layer-color: var(--lawnchair-green-on-color-container);
   width: fit-content;
+  -webkit-tap-highlight-color: transparent;
 }
 
 /* Links section */
