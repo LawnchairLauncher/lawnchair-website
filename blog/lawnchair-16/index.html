@@ -2,34 +2,34 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <meta content="ie=edge" http-equiv="X-UA-Compatible" />
 
   <title>Lawnchair 16: Expressively redesigned | Lawnchair Blogs</title>
   <meta
-          content="A look into what's new in the latest version of Lawnchair."
-          name="description"
+      content="A look into what's new in the latest version of Lawnchair."
+      name="description"
   />
   <link
-          crossorigin="anonymous"
-          href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
-          integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
-          referrerpolicy="no-referrer"
-          rel="stylesheet"
+      crossorigin="anonymous"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+      integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
+      referrerpolicy="no-referrer"
+      rel="stylesheet"
   />
   <link crossorigin href="https://cdnjs.cloudflare.com" rel="preconnect" />
   <link
-          crossorigin
-          href="https://scripts.simpleanalyticscdn.com"
-          rel="preconnect"
+      crossorigin
+      href="https://scripts.simpleanalyticscdn.com"
+      rel="preconnect"
   />
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
   <link
-          as="style"
-          fetchpriority="high"
-          href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap"
-          rel="preload"
+      as="style"
+      fetchpriority="high"
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap"
+      rel="preload"
   />
 
   <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" />
@@ -40,13 +40,14 @@
   <meta content="#15c666" name="msapplication-TileColor" />
   <meta content="#02d663" name="theme-color" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap"
+        rel="stylesheet">
 
   <link
-          as="image"
-          fetchpriority="high"
-          href="/images/lawnchair.webp"
-          rel="preload"
+      as="image"
+      fetchpriority="high"
+      href="/images/lawnchair.webp"
+      rel="preload"
   />
 
   <link href="/assets/m3/colors.css" rel="stylesheet" />
@@ -58,10 +59,10 @@
   <script defer src="/assets/common.js?newv6"></script>
 
   <link
-          href="https://lawnchair.app/blog/feed.xml"
-          rel="alternate"
-          title="RSS Feed"
-          type="application/rss+xml"
+      href="https://lawnchair.app/blog/feed.xml"
+      rel="alternate"
+      title="RSS Feed"
+      type="application/rss+xml"
   />
 </head>
 <body>
@@ -82,1584 +83,1591 @@
 <main>
   <section class="cover">
     <div class="cover__title">
-      <p class="date"><time datetime="2026-12-23">December 23, 2026</time></p>
+      <p class="date">
+        <time datetime="2026-12-23">December 23, 2026</time>
+      </p>
       <h1>Lawnchair 16: Expressively redesigned</h1>
       <p class="tagline">There's a <em>lot</em> to unpack in this release</p>
     </div>
     <picture>
-      <source srcset="/images/blog-lawnchair-16/webp/cover-photo-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
-      <source srcset="/images/blog-lawnchair-16/cover-photo-dark.png" media="(prefers-color-scheme: dark)">
+      <source media="(prefers-color-scheme: dark)" srcset="/images/blog-lawnchair-16/webp/cover-photo-dark.webp"
+              type="image/webp">
+      <source media="(prefers-color-scheme: dark)" srcset="/images/blog-lawnchair-16/cover-photo-dark.png">
       <source srcset="/images/blog-lawnchair-16/webp/cover-photo-light.webp" type="image/webp">
-      <img class="cover__image" src="/images/blog-lawnchair-16/cover-photo-light.png" height="auto" width="auto" alt="">
+      <img alt="" class="cover__image" height="auto" src="/images/blog-lawnchair-16/cover-photo-light.png" width="auto">
     </picture>
   </section>
   <div class="content-layout">
-  <aside class="contents">
-    <h2>On this page</h2>
-    <ul>
-      <li><a href="#experience">Overall experience</a></li>
-      <li><a href="#app-drawer">App drawer and search</a></li>
-      <li><a href="#icons">Icon customization</a></li>
-      <li><a href="#actions">Actions and gestures</a></li>
-      <li><a href="#compatibility">Compatibility</a></li>
-      <li><a href="#technical">Under the hood</a></li>
-      <li><a href="#community">Community</a></li>
-      <li><a href="#afterword">Afterword</a></li>
-    </ul>
-  </aside>
-  <article>
-    <section id="introduction">
-      <p>Hey everyone! Lawnchair 16 Beta 1 is finally here!</p>
-      <p>
-        This release is a substantive overhaul that introduces Material 3
-        Expressive throughout the launcher, brings back many long-requested
-        features, improves performance and usability, and adds so much more!
-      </p>
-      <p>
-        And yes, we managed to get this out in less than a year (even if
-        Android 17 is already out). That&rsquo;s quite nice compared to
-        previous years.
-      </p>
-      <p>
-        There&#39;s a lot to unpack, so if reading is tiring, well&hellip;
-        Fret not, as there&#39;s lots of images and videos to demonstrate
-        what&rsquo;s new.
-      </p>
-      <p>Don't want to read anyway? Download the app through the links below!</p>
-      <ul class="fancy-links">
-        <li>
-          <a
-                  class="fancy-link primary"
-                  href="https://github.com/LawnchairLauncher/lawnchair/releases/tag/v16.0.0-beta1.0"
-                  data-statelayer
-          >
-            <img
-                    class="dark-invert"
-                    src="/images/github.svg"
-                    alt=""
-                    aria-hidden="true"
-                    height="24"
-                    loading="lazy"
-            />
-            <span>GitHub</span></a
-          >
-        </li>
-        <li>
-          <!-- href="https://play.google.com/store/apps/details?id=app.lawnchair.play" -->
-          <a
-                  class="fancy-link secondary disabled"
-                  aria-disabled="true"
-                  data-statelayer
-          >
-            <img
-                    class="dark-invert"
-                    src="/images/play-store.svg"
-                    alt=""
-                    aria-hidden="true"
-                    height="24"
-                    loading="lazy"
-            />
-            <span>Play Store will update in a few days</span></a
-          >
-        </li>
+    <aside class="contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#experience">Overall experience</a></li>
+        <li><a href="#app-drawer">App drawer and search</a></li>
+        <li><a href="#icons">Icon customization</a></li>
+        <li><a href="#actions">Actions and gestures</a></li>
+        <li><a href="#compatibility">Compatibility</a></li>
+        <li><a href="#technical">Under the hood</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#afterword">Afterword</a></li>
       </ul>
-      <aside class="warning">
-        <h2 id="before-you-update">
-          Before you update&hellip;
-          <span>Back up backups to get back up-to-date</span>
+    </aside>
+    <article>
+      <section id="introduction">
+        <p>Hey everyone! Lawnchair 16 Beta 1 is finally here!</p>
+        <p>
+          This release is a substantive overhaul that introduces Material 3
+          Expressive throughout the launcher, brings back many long-requested
+          features, improves performance and usability, and adds so much more!
+        </p>
+        <p>
+          And yes, we managed to get this out in less than a year (even if
+          Android 17 is already out). That&rsquo;s quite nice compared to
+          previous years.
+        </p>
+        <p>
+          There&#39;s a lot to unpack, so if reading is tiring, well&hellip;
+          Fret not, as there&#39;s lots of images and videos to demonstrate
+          what&rsquo;s new.
+        </p>
+        <p>Don't want to read anyway? Download the app through the links below!</p>
+        <ul class="fancy-links">
+          <li>
+            <a
+                class="fancy-link primary"
+                data-statelayer
+                href="https://github.com/LawnchairLauncher/lawnchair/releases/tag/v16.0.0-beta1.0"
+            >
+              <img
+                  alt=""
+                  aria-hidden="true"
+                  class="dark-invert"
+                  height="24"
+                  loading="lazy"
+                  src="/images/github.svg"
+              />
+              <span>GitHub</span></a
+            >
+          </li>
+          <li>
+            <!-- href="https://play.google.com/store/apps/details?id=app.lawnchair.play" -->
+            <a
+                aria-disabled="true"
+                class="fancy-link secondary disabled"
+                data-statelayer
+            >
+              <img
+                  alt=""
+                  aria-hidden="true"
+                  class="dark-invert"
+                  height="24"
+                  loading="lazy"
+                  src="/images/play-store.svg"
+              />
+              <span>Play Store will update in a few days</span></a
+            >
+          </li>
+        </ul>
+        <aside class="warning">
+          <h2 id="before-you-update">
+            Before you update&hellip;
+            <span>Back up backups to get back up-to-date</span>
+          </h2>
+          <p>
+            This is still a Beta release, and you may experience issues and
+            incomplete functionality.
+          </p>
+          <p>
+            Please back up your layout before updating Lawnchair, so you can
+            easily restore your settings if you experience issues.
+          </p>
+        </aside>
+      </section>
+
+      <hr>
+
+      <section id="experience">
+        <h2 id="material-3-expressive">
+          A new look <span>With Material 3 Expressive</span>
         </h2>
         <p>
-          This is still a Beta release, and you may experience issues and
-          incomplete functionality.
+          The first thing you might notice after installing is&hellip; not much,
+          actually.
         </p>
         <p>
-          Please back up your layout before updating Lawnchair, so you can
-          easily restore your settings if you experience issues.
+          But try swiping around a bit, and you&rsquo;ll notice that Lawnchair
+          16 now supports Material 3 Expressive across the launcher!
         </p>
-      </aside>
-    </section>
-
-    <hr>
-
-    <section id="experience">
-      <h2 id="material-3-expressive">
-        A new look <span>With Material 3 Expressive</span>
-      </h2>
-      <p>
-        The first thing you might notice after installing is&hellip; not much,
-        actually.
-      </p>
-      <p>
-        But try swiping around a bit, and you&rsquo;ll notice that Lawnchair
-        16 now supports Material 3 Expressive across the launcher!
-      </p>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/new-look-home-screen.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/new-look-home-screen.png"
-                      alt="Home screen featuring Material 3 Expressive styling and updated spacing."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/new-look-drawer.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/new-look-drawer.png"
-                      alt="App drawer with redesigned Material 3 Expressive layout and typography."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/new-look-folder.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/new-look-folder.png"
-                      alt="Opened app folder showing redesigned rounded container geometry."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/new-look-settings.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/new-look-settings.png"
-                      alt="Launcher settings interface updated with Material 3 Expressive components."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        This means that the home screen, app drawer, folders, dialogs,
-        settings, and other UI elements have been updated to follow this
-        design language, which includes the shapes, animations, spacing, and
-        colors associated with it.
-      </p>
-      <p>
-        Alongside this, you might notice that the default font is now
-        <a href="https://fonts.google.com/specimen/Google+Sans+Flex"
-        >Google Sans Flex</a
-        >
-        to match the Pixel look.
-      </p>
+                    type="image/webp"
+                />
+                <img
+                    alt="Home screen featuring Material 3 Expressive styling and updated spacing."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/new-look-home-screen.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/new-look-drawer.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="App drawer with redesigned Material 3 Expressive layout and typography."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/new-look-drawer.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/new-look-folder.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Opened app folder showing redesigned rounded container geometry."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/new-look-folder.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/new-look-settings.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Launcher settings interface updated with Material 3 Expressive components."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/new-look-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          This means that the home screen, app drawer, folders, dialogs,
+          settings, and other UI elements have been updated to follow this
+          design language, which includes the shapes, animations, spacing, and
+          colors associated with it.
+        </p>
+        <p>
+          Alongside this, you might notice that the default font is now
+          <a href="https://fonts.google.com/specimen/Google+Sans+Flex"
+          >Google Sans Flex</a
+          >
+          to match the Pixel look.
+        </p>
 
-      <h2 id="blur">
-        I can&rsquo;t see! <span>&lsquo;Cause it&rsquo;s so blurry</span>
-      </h2>
-      <p>
-        Assuming that your device supports it (<a
-              href="https://source.android.com/docs/core/display/window-blurs#turn-window-blur-on-and-off"
-      >which requires Android 12+</a
-      >), you should definitely notice the blurring throughout the launcher.
-      </p>
-      <p>
-        This has been one of the most requested features since Lawnchair
-        Legacy, and it&#39;s back!
-      </p>
-      <p>
-        You&#39;ll see it in many cases, such as when opening the app drawer,
-        interacting with folders, and moving things around your home screen.
-      </p>
-      <p>
-        Blur availability depends on your Android version and device specs.
-      </p>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/blur-drag-drop.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/blur-drag-drop.png"
-                      alt="Background blur effect activated while dragging an item across the home screen."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/blur-search.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/blur-search.png"
-                      alt="Search overlay rendered with a translucent blurred wallpaper backdrop."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/blur-popup.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/blur-popup.png"
-                      alt="App context menu with a blurred background effect."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
+        <h2 id="blur">
+          I can&rsquo;t see! <span>&lsquo;Cause it&rsquo;s so blurry</span>
+        </h2>
+        <p>
+          Assuming that your device supports it (<a
+            href="https://source.android.com/docs/core/display/window-blurs#turn-window-blur-on-and-off"
+        >which requires Android 12+</a
+        >), you should definitely notice the blurring throughout the launcher.
+        </p>
+        <p>
+          This has been one of the most requested features since Lawnchair
+          Legacy, and it&#39;s back!
+        </p>
+        <p>
+          You&#39;ll see it in many cases, such as when opening the app drawer,
+          interacting with folders, and moving things around your home screen.
+        </p>
+        <p>
+          Blur availability depends on your Android version and device specs.
+        </p>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/blur-drag-drop.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Background blur effect activated while dragging an item across the home screen."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/blur-drag-drop.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/blur-search.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Search overlay rendered with a translucent blurred wallpaper backdrop."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/blur-search.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/blur-popup.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="App context menu with a blurred background effect."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/blur-popup.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
 
-      <h2 id="adaptive-layouts">
-        Have a tablet or foldable?
-        <span>We now support it, without the stretch</span>
-      </h2>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/adaptive-foldable.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/adaptive-foldable.png"
-                      alt="Foldable home screen layout dynamically adapted to the inner display."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="adaptive-layouts">
+          Have a tablet or foldable?
+          <span>We now support it, without the stretch</span>
+        </h2>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/adaptive-foldable.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Foldable home screen layout dynamically adapted to the inner display."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/adaptive-foldable.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/adaptive-foldable-drawer.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/adaptive-foldable-drawer.png"
-                      alt="App drawer grid scaling across an unfolded inner screen."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/adaptive-tablet.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/adaptive-tablet.png"
-                      alt="Tablet home screen maintaining proper icon proportions without stretching."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="App drawer grid scaling across an unfolded inner screen."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/adaptive-foldable-drawer.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/adaptive-tablet.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Tablet home screen maintaining proper icon proportions without stretching."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/adaptive-tablet.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/adaptive-tablet-drawer.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/adaptive-tablet-drawer.png"
-                      alt="Multi-column app drawer optimized for broad tablet displays."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        That&#39;s right! No more stretched phone layouts or cropped icons.
-      </p>
-      <p>Lawnchair now adapts its layout to your device.</p>
-      <p>
-        It works whether you&#39;re using a normal phone, a small phone, a
-        large phone, a tablet, a foldable, or something in between.
-      </p>
+                    type="image/webp"
+                />
+                <img
+                    alt="Multi-column app drawer optimized for broad tablet displays."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/adaptive-tablet-drawer.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          That&#39;s right! No more stretched phone layouts or cropped icons.
+        </p>
+        <p>Lawnchair now adapts its layout to your device.</p>
+        <p>
+          It works whether you&#39;re using a normal phone, a small phone, a
+          large phone, a tablet, a foldable, or something in between.
+        </p>
 
-      <h2 id="haptic-feedback">
-        Why do I hear buzzing?
-        <span>Well&hellip; not the insect, but the haptics</span>
-      </h2>
-      <p>
-        If you have a good vibration motor on your device, you might be used
-        to the nice haptics you experience when typing on your keyboard,
-        changing sliders, or just tapping things.
-      </p>
-      <p>
-        In that case, good news! Lawnchair 16 expands haptic feedback
-        throughout the launcher.
-      </p>
-      <p>
-        You&#39;ll find these small micro-interactions everywhere, from using
-        gestures and adjusting settings to swiping between different screens.
-      </p>
-      <p>
-        If the buzz is a bit too much, don&rsquo;t worry, as you can adjust
-        the vibration in Experimental features.
-      </p>
+        <h2 id="haptic-feedback">
+          Why do I hear buzzing?
+          <span>Well&hellip; not the insect, but the haptics</span>
+        </h2>
+        <p>
+          If you have a good vibration motor on your device, you might be used
+          to the nice haptics you experience when typing on your keyboard,
+          changing sliders, or just tapping things.
+        </p>
+        <p>
+          In that case, good news! Lawnchair 16 expands haptic feedback
+          throughout the launcher.
+        </p>
+        <p>
+          You&#39;ll find these small micro-interactions everywhere, from using
+          gestures and adjusting settings to swiping between different screens.
+        </p>
+        <p>
+          If the buzz is a bit too much, don&rsquo;t worry, as you can adjust
+          the vibration in Experimental features.
+        </p>
 
-      <h2 id="dock-settings">
-        Ships of all shapes and sizes <span>Just dock them in Lawnchair</span>
-      </h2>
-      <p>
-        Have you ever wished that Lawnchair&rsquo;s Dock were more
-        customizable, similar to those of other third-party launchers?
-      </p>
-      <p>
-        Well, that wish is now granted! We&rsquo;ve added a boatload of
-        customization options for the Dock, allowing you to change it to your
-        heart&rsquo;s content!
-      </p>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/dock-two-rows.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/dock-two-rows.png"
-                      alt="Home screen featuring an expanded two-row dock configuration."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="dock-settings">
+          Ships of all shapes and sizes <span>Just dock them in Lawnchair</span>
+        </h2>
+        <p>
+          Have you ever wished that Lawnchair&rsquo;s Dock were more
+          customizable, similar to those of other third-party launchers?
+        </p>
+        <p>
+          Well, that wish is now granted! We&rsquo;ve added a boatload of
+          customization options for the Dock, allowing you to change it to your
+          heart&rsquo;s content!
+        </p>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/dock-two-rows.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Home screen featuring an expanded two-row dock configuration."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/dock-two-rows.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/dock-pages-transition.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/dock-pages-transition.png"
-                      alt="Transition effect shown while paging between multiple dock screens."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Transition effect shown while paging between multiple dock screens."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/dock-pages-transition.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/dock-settings-style.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/dock-settings-style.png"
-                      alt="Dock settings showing customization options for padding and background colors."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Dock settings showing customization options for padding and background colors."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/dock-settings-style.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/dock-settings-grid.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/dock-settings-grid.png"
-                      alt="Grid settings menu for customizing dock rows and columns."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        This includes options to change the padding, the background color, and
-        similar settings, accompanied by a live preview of what is actually
-        happening.
-      </p>
-      <p>
-        We&rsquo;ve also added support for multiple dock pages and an option
-        to add yet another row to the dock! Perfect if you need to quickly
-        access apps within thumb&rsquo;s reach.
-      </p>
+                    type="image/webp"
+                />
+                <img
+                    alt="Grid settings menu for customizing dock rows and columns."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/dock-settings-grid.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          This includes options to change the padding, the background color, and
+          similar settings, accompanied by a live preview of what is actually
+          happening.
+        </p>
+        <p>
+          We&rsquo;ve also added support for multiple dock pages and an option
+          to add yet another row to the dock! Perfect if you need to quickly
+          access apps within thumb&rsquo;s reach.
+        </p>
 
-      <h2 id="at-a-glance">
-        Quickly see what&rsquo;s important <span>with At a Glance</span>
-      </h2>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/smartspace.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/smartspace.png"
-                      alt="At a Glance widget displaying active flashlight status and quick tips."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="at-a-glance">
+          Quickly see what&rsquo;s important <span>with At a Glance</span>
+        </h2>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/smartspace.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="At a Glance widget displaying active flashlight status and quick tips."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/smartspace.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/smartspace-settings.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/smartspace-settings.png"
-                      alt="Configuration options for At a Glance event sources."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        We&rsquo;ve added a few features to At a Glance, like the ability to
-        see if your flashlight is on and quick tips when you&rsquo;ve just
-        started using Lawnchair.
-      </p>
-      <p>
-        Also, the issue of At a Glance being misaligned on devices like
-        tablets, especially when using apps like Smartspacer, has been mostly
-        fixed with this release. No need to settle for a widget to ensure that
-        the alignment is correct!
-      </p>
-      <p>
-        This will be the last release, though, in which we add additional
-        features to At a Glance, and we suggest using
-        <a href="https://github.com/KieronQuinn/Smartspacer">Smartspacer</a>
-        if you want more customization and features.
-      </p>
-    </section>
+                    type="image/webp"
+                />
+                <img
+                    alt="Configuration options for At a Glance event sources."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/smartspace-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          We&rsquo;ve added a few features to At a Glance, like the ability to
+          see if your flashlight is on and quick tips when you&rsquo;ve just
+          started using Lawnchair.
+        </p>
+        <p>
+          Also, the issue of At a Glance being misaligned on devices like
+          tablets, especially when using apps like Smartspacer, has been mostly
+          fixed with this release. No need to settle for a widget to ensure that
+          the alignment is correct!
+        </p>
+        <p>
+          This will be the last release, though, in which we add additional
+          features to At a Glance, and we suggest using
+          <a href="https://github.com/KieronQuinn/Smartspacer">Smartspacer</a>
+          if you want more customization and features.
+        </p>
+      </section>
 
-    <section id="app-drawer">
-      <h2 id="app-suggestions">
-        Predict your next move <span>App suggestions without root</span>
-      </h2>
-      <p>
-        If you were hoping for a fancy AI system to predict your next move,
-        well, we have something a little less intelligent, but considerably
-        more predictable.
-      </p>
-      <p>
-        In other words, Lawnchair now supports app predictions, another
-        commonly requested feature!
-      </p>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/app-suggestions.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/app-suggestions.png"
-                      alt="Suggested applications displayed at the top of the app drawer."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+      <section id="app-drawer">
+        <h2 id="app-suggestions">
+          Predict your next move <span>App suggestions without root</span>
+        </h2>
+        <p>
+          If you were hoping for a fancy AI system to predict your next move,
+          well, we have something a little less intelligent, but considerably
+          more predictable.
+        </p>
+        <p>
+          In other words, Lawnchair now supports app predictions, another
+          commonly requested feature!
+        </p>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/app-suggestions.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Suggested applications displayed at the top of the app drawer."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/app-suggestions.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/app-suggestion-settings.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/app-suggestion-settings.png"
-                      alt="Settings screen to toggle and customize predictive app suggestions."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        This shows up near the top of the app drawer, showing suggested apps
-        based on what you usually do on your device. It can optionally replace
-        your dock to allow quick access to these suggestions.
-      </p>
-      <p>
-        The system gets smarter as you use Lawnchair over time, but you can
-        make it even more accurate by optionally granting usage access in
-        settings.
-      </p>
+                    type="image/webp"
+                />
+                <img
+                    alt="Settings screen to toggle and customize predictive app suggestions."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/app-suggestion-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          This shows up near the top of the app drawer, showing suggested apps
+          based on what you usually do on your device. It can optionally replace
+          your dock to allow quick access to these suggestions.
+        </p>
+        <p>
+          The system gets smarter as you use Lawnchair over time, but you can
+          make it even more accurate by optionally granting usage access in
+          settings.
+        </p>
 
-      <h2 id="app-drawer-folders">
-        App drawer folders <span>That&rsquo;s actually fast to load</span>
-      </h2>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <video
-                    controls
-                    playsinline
-                    controlsList="nofullscreen noremoteplayback"
-                    muted
-                    aria-label="Demonstration of rapid app drawer folder creation"
-                    style="max-width: 1080px"
-            >
-              <source
-                      src="/images/blog-lawnchair-16/folder_creation_speed.webm"
-                      type="video/webm"
-              />
-              <source
-                      src="/images/blog-lawnchair-16/folder_creation_speed.mp4"
-                      type="video/mp4"
-              />
-            </video>
-          </li>
-          <li>
-            <video
-                    controls
-                    playsinline
-                    controlsList="nofullscreen noremoteplayback"
-                    muted
-                    aria-label="Demonstration of quick folder editing and reordering"
-                    style="max-width: 1080px"
-            >
-              <source
-                      src="/images/blog-lawnchair-16/folder_editing.webm"
-                      type="video/webm"
-              />
-              <source
-                      src="/images/blog-lawnchair-16/folder_editing.mp4"
-                      type="video/mp4"
-              />
-            </video>
-          </li>
-        </ul>
-      </figure>
-      <p>We heard you, we fixed it, and you&rsquo;ll love this.</p>
-      <p>
-        No more staring blankly at the progress bar when editing app drawer
-        folders, as Lawnchair now loads significantly faster when creating,
-        editing, and reordering folders!
-      </p>
-      <p>
-        You can also access folder-related actions directly from the app
-        drawer by just long-pressing a folder, instead of manually digging
-        through settings.
-      </p>
+        <h2 id="app-drawer-folders">
+          App drawer folders <span>That&rsquo;s actually fast to load</span>
+        </h2>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <video
+                  aria-label="Demonstration of rapid app drawer folder creation"
+                  controls
+                  controlsList="nofullscreen noremoteplayback"
+                  muted
+                  playsinline
+                  style="max-width: 1080px"
+              >
+                <source
+                    src="/images/blog-lawnchair-16/folder_creation_speed.webm"
+                    type="video/webm"
+                />
+                <source
+                    src="/images/blog-lawnchair-16/folder_creation_speed.mp4"
+                    type="video/mp4"
+                />
+              </video>
+            </li>
+            <li>
+              <video
+                  aria-label="Demonstration of quick folder editing and reordering"
+                  controls
+                  controlsList="nofullscreen noremoteplayback"
+                  muted
+                  playsinline
+                  style="max-width: 1080px"
+              >
+                <source
+                    src="/images/blog-lawnchair-16/folder_editing.webm"
+                    type="video/webm"
+                />
+                <source
+                    src="/images/blog-lawnchair-16/folder_editing.mp4"
+                    type="video/mp4"
+                />
+              </video>
+            </li>
+          </ul>
+        </figure>
+        <p>We heard you, we fixed it, and you&rsquo;ll love this.</p>
+        <p>
+          No more staring blankly at the progress bar when editing app drawer
+          folders, as Lawnchair now loads significantly faster when creating,
+          editing, and reordering folders!
+        </p>
+        <p>
+          You can also access folder-related actions directly from the app
+          drawer by just long-pressing a folder, instead of manually digging
+          through settings.
+        </p>
 
-      <h2 id="look-this-up">
-        Look this up <span>Quickly and consistently</span>
-      </h2>
-      <p>
-        Have you ever searched in Lawnchair, only to find that results appear
-        late, inconsistently, or not at all? We know how frustrating that can
-        be.
-      </p>
-      <p>
-        Thankfully, with this release, the search experience has been heavily
-        reworked for performance and usability!
-      </p>
-      <p>
-        Animations and the general search layout have been improved, and the
-        settings UI has been tweaked to be simpler and more intuitive to use.
-      </p>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <video
-                    controls
-                    playsinline
-                    controlsList="nofullscreen noremoteplayback"
-                    muted
-                    aria-label="Demonstration of smooth in-app search animations and result loading"
-                    style="max-width: 1080px"
-            >
-              <source
-                      src="/images/blog-lawnchair-16/search_ux_demo.webm"
-                      type="video/webm"
-              />
-              <source
-                      src="/images/blog-lawnchair-16/search_ux_demo.mp4"
-                      type="video/mp4"
-              />
-            </video>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="look-this-up">
+          Look this up <span>Quickly and consistently</span>
+        </h2>
+        <p>
+          Have you ever searched in Lawnchair, only to find that results appear
+          late, inconsistently, or not at all? We know how frustrating that can
+          be.
+        </p>
+        <p>
+          Thankfully, with this release, the search experience has been heavily
+          reworked for performance and usability!
+        </p>
+        <p>
+          Animations and the general search layout have been improved, and the
+          settings UI has been tweaked to be simpler and more intuitive to use.
+        </p>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <video
+                  aria-label="Demonstration of smooth in-app search animations and result loading"
+                  controls
+                  controlsList="nofullscreen noremoteplayback"
+                  muted
+                  playsinline
+                  style="max-width: 1080px"
+              >
+                <source
+                    src="/images/blog-lawnchair-16/search_ux_demo.webm"
+                    type="video/webm"
+                />
+                <source
+                    src="/images/blog-lawnchair-16/search_ux_demo.mp4"
+                    type="video/mp4"
+                />
+              </video>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/search-dock-settings.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/search-dock-settings.png"
-                      alt="Dock search settings with third-party providers such as Cromite and Vivaldi."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Dock search settings with third-party providers such as Cromite and Vivaldi."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/search-dock-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/search-drawer-settings.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/search-drawer-settings.png"
-                      alt="App drawer search settings interface for configuring search behavior."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        On top of that, we&rsquo;ve expanded the list of dock search
-        providers, with support for apps like Cromite, Vivaldi, and Waterfox.
-      </p>
-    </section>
+                    type="image/webp"
+                />
+                <img
+                    alt="App drawer search settings interface for configuring search behavior."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/search-drawer-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          On top of that, we&rsquo;ve expanded the list of dock search
+          providers, with support for apps like Cromite, Vivaldi, and Waterfox.
+        </p>
+      </section>
 
-    <section id="icons">
-      <h2 id="cookie-cutter-shapes">
-        Cookie cutter shapes <span>From expressive to quirky</span>
-      </h2>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/icon-shape-cookie.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/icon-shape-cookie.png"
-                      alt="Icons masked in a scalloped cookie-cutter shape."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/icon-shape-heart.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/icon-shape-heart.png"
-                      alt="Icons rendered using a heart-shaped silhouette."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/icon-shape-vessel.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/icon-shape-vessel.png"
-                      alt="Icons styled with an elongated vessel shape."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+      <section id="icons">
+        <h2 id="cookie-cutter-shapes">
+          Cookie cutter shapes <span>From expressive to quirky</span>
+        </h2>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/icon-shape-cookie.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Icons masked in a scalloped cookie-cutter shape."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/icon-shape-cookie.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/icon-shape-heart.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Icons rendered using a heart-shaped silhouette."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/icon-shape-heart.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/icon-shape-vessel.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Icons styled with an elongated vessel shape."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/icon-shape-vessel.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/icon-shape-very-sunny.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/icon-shape-very-sunny.png"
-                      alt="Icons masked in a decorative sunburst shape."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Icons masked in a decorative sunburst shape."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/icon-shape-very-sunny.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/icon-shape-settings.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/icon-shape-settings.png"
-                      alt="Icon shape settings menu presenting over twenty distinct shape choices."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Icon shape settings menu presenting over twenty distinct shape choices."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/icon-shape-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/icon-shape-folder-settings.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/icon-shape-folder-settings.png"
-                      alt="Folder shape settings enabling independent mask styles for folders."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        Do you feel like the circle, squircle, or default shape your icons
-        have is boring and corporate?
-      </p>
-      <p>
-        Do you wish that your icons had a bit more&hellip; expressiveness?
-      </p>
-      <p>
-        Lawnchair 16 has you covered. With 20+ icon shapes to choose from,
-        you&#39;ll be more than satisfied with the variety of confectionery
-        icons to choose from.
-      </p>
-      <p>
-        Aside from this, you can now choose a different shape for your folder
-        icons. Perfect if you get confused about what a folder icon is for
-        some reason&hellip;
-      </p>
+                    type="image/webp"
+                />
+                <img
+                    alt="Folder shape settings enabling independent mask styles for folders."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/icon-shape-folder-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          Do you feel like the circle, squircle, or default shape your icons
+          have is boring and corporate?
+        </p>
+        <p>
+          Do you wish that your icons had a bit more&hellip; expressiveness?
+        </p>
+        <p>
+          Lawnchair 16 has you covered. With 20+ icon shapes to choose from,
+          you&#39;ll be more than satisfied with the variety of confectionery
+          icons to choose from.
+        </p>
+        <p>
+          Aside from this, you can now choose a different shape for your folder
+          icons. Perfect if you get confused about what a folder icon is for
+          some reason&hellip;
+        </p>
 
-      <h2 id="themed-icons-that-work">
-        Themed icons that work <span>And have a motif of simplicity</span>
-      </h2>
-      <p>
-        You might have noticed that if you want to customize how your icons
-        look, the settings for icon packs and themed icons have been
-        separated.
-      </p>
-      <p>And that&#39;s intentional!</p>
-      <p>
-        Themed icons have been reworked to be simpler and more consistent to
-        use. There are also additional settings to change, like choosing a
-        supported themed icon pack or restyling all icons to match the colors
-        of your device.
-      </p>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="themed-icons-that-work">
+          Themed icons that work <span>And have a motif of simplicity</span>
+        </h2>
+        <p>
+          You might have noticed that if you want to customize how your icons
+          look, the settings for icon packs and themed icons have been
+          separated.
+        </p>
+        <p>And that&#39;s intentional!</p>
+        <p>
+          Themed icons have been reworked to be simpler and more consistent to
+          use. There are also additional settings to change, like choosing a
+          supported themed icon pack or restyling all icons to match the colors
+          of your device.
+        </p>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/themed-icon-settings.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/themed-icon-settings.png"
-                      alt="Dedicated themed icons configuration menu separated from general icon pack settings."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Dedicated themed icons configuration menu separated from general icon pack settings."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/themed-icon-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/themed-icons-default.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/themed-icons-default.png"
-                      alt="Home screen filled with unified, dynamically themed monochrome icons."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Home screen filled with unified, dynamically themed monochrome icons."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/themed-icons-default.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/themed-icons-transparent.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/themed-icons-transparent.png"
-                      alt="Home screen displaying themed icons styled with transparent backgrounds."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
+                    type="image/webp"
+                />
+                <img
+                    alt="Home screen displaying themed icons styled with transparent backgrounds."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/themed-icons-transparent.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
 
-      <h2 id="icons-that-work-profile">
-        Icons that work (profile) <span>Badges without the crashes</span>
-      </h2>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="icons-that-work-profile">
+          Icons that work (profile) <span>Badges without the crashes</span>
+        </h2>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/work-profile-icons.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/work-profile-icons.png"
-                      alt="Customized work profile app icons displaying clear badge overlays."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Customized work profile app icons displaying clear badge overlays."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/work-profile-icons.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/work-profile-drawer.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/work-profile-drawer.png"
-                      alt="App drawer view showing separated personal and work profile tabs."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        For the fancy people who use work profiles (protip:
-        <a href="https://github.com/oasisfeng/island">install Island</a> and
-        thank us later), have you ever tried customizing a work profile icon
-        to something else, only for it to fail and even crash the launcher?
-      </p>
-      <p>
-        Do you ever get confused when you try to differentiate your icons
-        because the small badges are applied inconsistently?
-      </p>
-      <p>
-        Not to worry now, as Lawnchair no longer crashes in this scenario! And
-        the badges that differentiate these icons are back again in this
-        release.
-      </p>
-    </section>
+                    type="image/webp"
+                />
+                <img
+                    alt="App drawer view showing separated personal and work profile tabs."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/work-profile-drawer.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          For the fancy people who use work profiles (protip:
+          <a href="https://github.com/oasisfeng/island">install Island</a> and
+          thank us later), have you ever tried customizing a work profile icon
+          to something else, only for it to fail and even crash the launcher?
+        </p>
+        <p>
+          Do you ever get confused when you try to differentiate your icons
+          because the small badges are applied inconsistently?
+        </p>
+        <p>
+          Not to worry now, as Lawnchair no longer crashes in this scenario! And
+          the badges that differentiate these icons are back again in this
+          release.
+        </p>
+      </section>
 
-    <section id="actions">
-      <h2 id="take-action">
-        Take action <span>And do things with Lawnchair</span>
-      </h2>
-      <p>
-        We&rsquo;ve improved the gesture system to add additional gestures,
-        such as two-finger swipe animations, but that&rsquo;s not the major
-        change here.
-      </p>
-      <p>
-        That&rsquo;s right. The Actions system has been ported back in this
-        release!
-      </p>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+      <section id="actions">
+        <h2 id="take-action">
+          Take action <span>And do things with Lawnchair</span>
+        </h2>
+        <p>
+          We&rsquo;ve improved the gesture system to add additional gestures,
+          such as two-finger swipe animations, but that&rsquo;s not the major
+          change here.
+        </p>
+        <p>
+          That&rsquo;s right. The Actions system has been ported back in this
+          release!
+        </p>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/actions-widget-drawer.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/actions-widget-drawer.png"
-                      alt="Widget drawer displaying launcher-specific custom action shortcuts."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/actions-shortcut.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/actions-shortcut.png"
-                      alt="Contextual shortcut menu initiating a launcher action."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+                    type="image/webp"
+                />
+                <img
+                    alt="Widget drawer displaying launcher-specific custom action shortcuts."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/actions-widget-drawer.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/actions-shortcut.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Contextual shortcut menu initiating a launcher action."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/actions-shortcut.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/actions-gesture-settings.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/actions-gesture-settings.png"
-                      alt="Gesture assignment settings linking user gestures to launcher actions."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/actions-list.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/actions-list.png"
-                      alt="Selectable list of supported system and launcher actions."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        This system allows you to do things within Lawnchair and on your
-        device. You can start an action by performing a gesture, tapping a
-        specific shortcut, or using one of the two new features listed below.
-      </p>
-      <p>
-        The list of supported actions has been expanded as well to include
-        additional system actions, like opening Quick Settings or the Recents
-        screen.
-      </p>
+                    type="image/webp"
+                />
+                <img
+                    alt="Gesture assignment settings linking user gestures to launcher actions."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/actions-gesture-settings.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/actions-list.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Selectable list of supported system and launcher actions."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/actions-list.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          This system allows you to do things within Lawnchair and on your
+          device. You can start an action by performing a gesture, tapping a
+          specific shortcut, or using one of the two new features listed below.
+        </p>
+        <p>
+          The list of supported actions has been expanded as well to include
+          additional system actions, like opening Quick Settings or the Recents
+          screen.
+        </p>
 
-      <h2 id="do-more-with-a-single-icon">
-        Do more with a single icon <span>With tap and swipe gestures</span>
-      </h2>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <video
-                    controls
-                    playsinline
-                    controlsList="nofullscreen noremoteplayback"
-                    muted
-                    aria-label="Demonstration of executing custom actions by swiping directly on an app icon"
-                    style="max-width: 1080px"
-            >
-              <source
-                      src="/images/blog-lawnchair-16/icon_gestures.webm"
-                      type="video/webm"
-              />
-              <source
-                      src="/images/blog-lawnchair-16/icon_gestures.mp4"
-                      type="video/mp4"
-              />
-            </video>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="do-more-with-a-single-icon">
+          Do more with a single icon <span>With tap and swipe gestures</span>
+        </h2>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <video
+                  aria-label="Demonstration of executing custom actions by swiping directly on an app icon"
+                  controls
+                  controlsList="nofullscreen noremoteplayback"
+                  muted
+                  playsinline
+                  style="max-width: 1080px"
+              >
+                <source
+                    src="/images/blog-lawnchair-16/icon_gestures.webm"
+                    type="video/webm"
+                />
+                <source
+                    src="/images/blog-lawnchair-16/icon_gestures.mp4"
+                    type="video/mp4"
+                />
+              </video>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/icon-gestures-editing.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/icon-gestures-editing.png"
-                      alt="Interface for binding four directional swipe gestures to an individual app icon."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>Remember icon swipe gestures in Lawnchair Legacy?</p>
-      <p>
-        Well, after being stuck in experimental settings for the past few
-        years, you can now do this again for any app icon!
-      </p>
-      <p>
-        To do this, long-press any icon, tap Customize, and choose what action
-        to perform based on the four listed gestures. This means that you can
-        now do five different things depending on whether you swiped or tapped
-        an icon.
-      </p>
-      <p>The possibilities are endless!</p>
+                    type="image/webp"
+                />
+                <img
+                    alt="Interface for binding four directional swipe gestures to an individual app icon."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/icon-gestures-editing.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>Remember icon swipe gestures in Lawnchair Legacy?</p>
+        <p>
+          Well, after being stuck in experimental settings for the past few
+          years, you can now do this again for any app icon!
+        </p>
+        <p>
+          To do this, long-press any icon, tap Customize, and choose what action
+          to perform based on the four listed gestures. This means that you can
+          now do five different things depending on whether you swiped or tapped
+          an icon.
+        </p>
+        <p>The possibilities are endless!</p>
 
-      <h2 id="more-icons-per-icon">
-        More icons per icon <span>With cover mode</span>
-      </h2>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <video
-                    controls
-                    playsinline
-                    controlsList="nofullscreen noremoteplayback"
-                    muted
-                    aria-label="Demonstration of folder cover mode opening the primary app on tap and the folder on swipe"
-                    style="max-width: 1080px"
-            >
-              <source
-                      src="/images/blog-lawnchair-16/folder_cover_mode.webm"
-                      type="video/webm"
-              />
-              <source
-                      src="/images/blog-lawnchair-16/folder_cover_mode.mp4"
-                      type="video/mp4"
-              />
-            </video>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="more-icons-per-icon">
+          More icons per icon <span>With cover mode</span>
+        </h2>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <video
+                  aria-label="Demonstration of folder cover mode opening the primary app on tap and the folder on swipe"
+                  controls
+                  controlsList="nofullscreen noremoteplayback"
+                  muted
+                  playsinline
+                  style="max-width: 1080px"
+              >
+                <source
+                    src="/images/blog-lawnchair-16/folder_cover_mode.webm"
+                    type="video/webm"
+                />
+                <source
+                    src="/images/blog-lawnchair-16/folder_cover_mode.mp4"
+                    type="video/mp4"
+                />
+              </video>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/folder-cover-popup.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/folder-cover-popup.png"
-                      alt="Folder cover settings popup enabling the first app's icon as the folder cover."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>Cover mode is back in this release!</p>
-      <p>
-        It only makes sense for us to port this feature, considering that icon
-        swipe gestures are back.
-      </p>
-      <p>
-        For the unaware, this replaces the default folder icon with the icon
-        of the first app inside the folder, allowing you to have a cleaner
-        home screen. You can still access the folder by swiping up on the
-        icon.
-      </p>
-    </section>
+                    type="image/webp"
+                />
+                <img
+                    alt="Folder cover settings popup enabling the first app's icon as the folder cover."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/folder-cover-popup.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>Cover mode is back in this release!</p>
+        <p>
+          It only makes sense for us to port this feature, considering that icon
+          swipe gestures are back.
+        </p>
+        <p>
+          For the unaware, this replaces the default folder icon with the icon
+          of the first app inside the folder, allowing you to have a cleaner
+          home screen. You can still access the folder by swiping up on the
+          icon.
+        </p>
+      </section>
 
-    <section id="compatibility">
-      <h2 id="you-still-use-your-insert-old-device">
-        You still use your [insert old device]?
-        <span>Backwards and forwards compatibility</span>
-      </h2>
-      <p>
-        Of course, we wouldn&rsquo;t want to bring the future without
-        supporting the past.
-      </p>
-      <p>
-        From your budget Xiaomi running MIUI on Android 8 to your shiny new
-        Pixel 11 Pro running Android 17, we&#39;ve worked hard to keep
-        Lawnchair compatible across a wide range of devices.
-      </p>
-      <p>
-        Please don&rsquo;t conclude that we have tested everything, though.
-      </p>
-      <p>
-        While we did try our best to take note of community feedback,
-        compatibility issues can still slip through the cracks. If you have
-        any feedback, you are welcome to report it through the links below.
-      </p>
-      <p>
-        <a class="fancy-link primary" href="https://github.com/lawnchairlauncher/lawnchair" data-statelayer="">
-          <img class="dark-invert" src="/images/github.svg" alt="" aria-hidden="true" height="24" loading="lazy">
-          <span>Report an issue on GitHub</span></a>
-      </p>
+      <section id="compatibility">
+        <h2 id="you-still-use-your-insert-old-device">
+          You still use your [insert old device]?
+          <span>Backwards and forwards compatibility</span>
+        </h2>
+        <p>
+          Of course, we wouldn&rsquo;t want to bring the future without
+          supporting the past.
+        </p>
+        <p>
+          From your budget Xiaomi running MIUI on Android 8 to your shiny new
+          Pixel 11 Pro running Android 17, we&#39;ve worked hard to keep
+          Lawnchair compatible across a wide range of devices.
+        </p>
+        <p>
+          Please don&rsquo;t conclude that we have tested everything, though.
+        </p>
+        <p>
+          While we did try our best to take note of community feedback,
+          compatibility issues can still slip through the cracks. If you have
+          any feedback, you are welcome to report it through the links below.
+        </p>
+        <p>
+          <a class="fancy-link primary" data-statelayer="" href="https://github.com/lawnchairlauncher/lawnchair">
+            <img alt="" aria-hidden="true" class="dark-invert" height="24" loading="lazy" src="/images/github.svg">
+            <span>Report an issue on GitHub</span></a>
+        </p>
 
-      <h2 id="for-the-1-with-root">
-        For the 1% with root
-        <span>(Experimental) QuickSwitch support on Android 15 to 16</span>
-      </h2>
-      <p>
-        Despite all the changes in the Android landscape, we still strive to
-        support this.
-      </p>
-      <p>
-        With OEMs making rooting harder and harder, Google adding more and
-        more restrictions for third-party launchers, and the AOSP team
-        breaking Launcher3 in every Android update, it&rsquo;s no wonder that
-        supporting QuickSwitch is something that not a lot of launchers do.
-      </p>
-      <p>
-        As a result, this version of Lawnchair introduces experimental
-        QuickSwitch support for Android 15 and 16. Compatibility will vary
-        significantly depending on your device, ROM, and configuration, and
-        you may experience issues or crashes. As always, stock Android devices
-        usually fare better in this regard.
-      </p>
-      <p>
-        Also, support for older Android versions is not currently a priority,
-        given the work involved in backporting the necessary changes.
-      </p>
-      <p>
-        But hey, if everything works, enjoy those smooth gestures and
-        animations. You deserve it :P
-      </p>
+        <h2 id="for-the-1-with-root">
+          For the 1% with root
+          <span>(Experimental) QuickSwitch support on Android 15 to 16</span>
+        </h2>
+        <p>
+          Despite all the changes in the Android landscape, we still strive to
+          support this.
+        </p>
+        <p>
+          With OEMs making rooting harder and harder, Google adding more and
+          more restrictions for third-party launchers, and the AOSP team
+          breaking Launcher3 in every Android update, it&rsquo;s no wonder that
+          supporting QuickSwitch is something that not a lot of launchers do.
+        </p>
+        <p>
+          As a result, this version of Lawnchair introduces experimental
+          QuickSwitch support for Android 15 and 16. Compatibility will vary
+          significantly depending on your device, ROM, and configuration, and
+          you may experience issues or crashes. As always, stock Android devices
+          usually fare better in this regard.
+        </p>
+        <p>
+          Also, support for older Android versions is not currently a priority,
+          given the work involved in backporting the necessary changes.
+        </p>
+        <p>
+          But hey, if everything works, enjoy those smooth gestures and
+          animations. You deserve it :P
+        </p>
 
-      <h2 id="discovering-that-something-broke">
-        Discovering that something broke
-        <span>Google Discover might not come back&hellip;</span>
-      </h2>
-      <p>
-        If you
-        <a
-                href="https://www.androidauthority.com/google-discover-third-party-launchers-3747198/"
-        >have not read the news yet</a
-        >, a recent Google app update has broken the Google Discover (Google
-        Feed) integration in third party launchers, which includes Lawnchair
-        and our Lawnfeed integration.
-      </p>
-      <p>
-        Unfortunately, there isn&rsquo;t really much that the team can do,
-        aside from downgrading the Google app to an older version without
-        these changes.
-      </p>
-      <p>
-        While the Lawnchair team believes that this may have been an
-        intentional change, Google has not publicly clarified its intentions.
-        We will update the community if we can find a possible solution to
-        this, but things aren&rsquo;t exactly looking positive in this regard.
-      </p>
-    </section>
+        <h2 id="discovering-that-something-broke">
+          Discovering that something broke
+          <span>Google Discover might not come back&hellip;</span>
+        </h2>
+        <p>
+          If you
+          <a
+              href="https://www.androidauthority.com/google-discover-third-party-launchers-3747198/"
+          >have not read the news yet</a
+          >, a recent Google app update has broken the Google Discover (Google
+          Feed) integration in third party launchers, which includes Lawnchair
+          and our Lawnfeed integration.
+        </p>
+        <p>
+          Unfortunately, there isn&rsquo;t really much that the team can do,
+          aside from downgrading the Google app to an older version without
+          these changes.
+        </p>
+        <p>
+          While the Lawnchair team believes that this may have been an
+          intentional change, Google has not publicly clarified its intentions.
+          We will update the community if we can find a possible solution to
+          this, but things aren&rsquo;t exactly looking positive in this regard.
+        </p>
+      </section>
 
-    <section id="technical">
-      <h2 id="so-many-technical-changes">
-        So many technical changes <span>Throw away, rewrite, or keep?</span>
-      </h2>
-      <p>
-        While most of the changes we&#39;ve discussed so far are things
-        you&#39;ll notice when using Lawnchair, there&#39;s a lot more
-        happening underneath. In fact, getting Lawnchair 16 to this point
-        required some significant changes to the codebase. This section will
-        be a bit longer, but it&rsquo;s still worth highlighting, considering
-        we did a lot of things behind this release.
-      </p>
-      <p>
-        If you aren&#39;t already aware, Launcher3 is quite complex. It&#39;s
-        one of the most complicated &quot;normal&quot; apps out there, partly
-        because it&#39;s developed as a system component (to power the Recents
-        screen), yet was originally designed to be a standalone application
-        (unlike SystemUI and other components).
-      </p>
-      <p>
-        Lawnchair does build on top of Launcher3, but after around five years
-        of continuous development, codebase churn, and the accumulation of
-        additional features, it became increasingly difficult to maintain the
-        launcher.
-      </p>
-      <p>
-        Furthermore, with Android 13, the AOSP team fundamentally changed
-        iconloaderlib (a library that handles icons throughout the launcher).
-        We didn&#39;t port these changes to Lawnchair 14 and 15, resulting in
-        the weird and inconsistent implementation of the icon system.
-      </p>
-      <p>
-        As such, when rebasing Lawnchair 16, we decided to start fresh and
-        basically abandon all the changes we had made to Launcher3&rsquo;s
-        code. Afterward, we then slowly, file by file, reintroduced
-        Lawnchair&rsquo;s changes until the launcher was in a working state
-        with all customizations applied again.
-      </p>
-      <p>
-        This process took several months to complete, and even then, when we
-        initially merged the release into our main development branch, so many
-        things were still broken or unfinished.
-      </p>
-      <p>
-        Thankfully, due to the sustained efforts of our core team, alongside
-        contributors who helped along the way (don&#39;t worry, we&#39;ll
-        credit you in the end!), we eventually made Lawnchair usable enough to
-        start Nightly releases again.
-      </p>
-      <p>
-        And after a few more months in development, well, look at what
-        you&#39;re reading now!
-      </p>
-    </section>
+      <section id="technical">
+        <h2 id="so-many-technical-changes">
+          So many technical changes <span>Throw away, rewrite, or keep?</span>
+        </h2>
+        <p>
+          While most of the changes we&#39;ve discussed so far are things
+          you&#39;ll notice when using Lawnchair, there&#39;s a lot more
+          happening underneath. In fact, getting Lawnchair 16 to this point
+          required some significant changes to the codebase. This section will
+          be a bit longer, but it&rsquo;s still worth highlighting, considering
+          we did a lot of things behind this release.
+        </p>
+        <p>
+          If you aren&#39;t already aware, Launcher3 is quite complex. It&#39;s
+          one of the most complicated &quot;normal&quot; apps out there, partly
+          because it&#39;s developed as a system component (to power the Recents
+          screen), yet was originally designed to be a standalone application
+          (unlike SystemUI and other components).
+        </p>
+        <p>
+          Lawnchair does build on top of Launcher3, but after around five years
+          of continuous development, codebase churn, and the accumulation of
+          additional features, it became increasingly difficult to maintain the
+          launcher.
+        </p>
+        <p>
+          Furthermore, with Android 13, the AOSP team fundamentally changed
+          iconloaderlib (a library that handles icons throughout the launcher).
+          We didn&#39;t port these changes to Lawnchair 14 and 15, resulting in
+          the weird and inconsistent implementation of the icon system.
+        </p>
+        <p>
+          As such, when rebasing Lawnchair 16, we decided to start fresh and
+          basically abandon all the changes we had made to Launcher3&rsquo;s
+          code. Afterward, we then slowly, file by file, reintroduced
+          Lawnchair&rsquo;s changes until the launcher was in a working state
+          with all customizations applied again.
+        </p>
+        <p>
+          This process took several months to complete, and even then, when we
+          initially merged the release into our main development branch, so many
+          things were still broken or unfinished.
+        </p>
+        <p>
+          Thankfully, due to the sustained efforts of our core team, alongside
+          contributors who helped along the way (don&#39;t worry, we&#39;ll
+          credit you in the end!), we eventually made Lawnchair usable enough to
+          start Nightly releases again.
+        </p>
+        <p>
+          And after a few more months in development, well, look at what
+          you&#39;re reading now!
+        </p>
+      </section>
 
-    <section id="community">
-      <h2 id="new-docs-website">
-        New docs website <span>For those that actually read these</span>
-      </h2>
-      <figure class="standalone">
-        <picture>
-          <source
-                  srcset="/images/blog-lawnchair-16/webp/new-docs-website.webp"
-                  type="image/webp"
-          />
-          <img
-                  alt="Preview of the newly launched Lawnchair documentation homepage."
-                  src="/images/blog-lawnchair-16/new-docs-website.png"
-                  width="1080"
-                  loading="lazy"
-          />
-        </picture>
-      </figure>
-      <p>
-        If you haven&rsquo;t checked our website for a while, well,
-        that&rsquo;s a shame. Try looking at it now, as you might see a new
-        link in the header linking to something&hellip;
-      </p>
-      <p>
-        To cut to the chase, we now have actual documentation for Lawnchair!
-        No need to hunt in Telegram, Discord, or whatever obscure forum for
-        answers to common questions when you can just search our docs
-        directly.
-      </p>
-      <p>
-        <a
-                class="fancy-link primary"
-                href="https://docs.lawnchair.app"
-                data-statelayer
-        >
-          <img
-                  class="dark-invert"
-                  src="/images/wiki.svg"
-                  alt=""
-                  aria-hidden="true"
-                  height="24"
-                  loading="lazy"
-          />
-          <span>View our docs</span></a
-        >
-      </p>
-      <p>
-        The docs website also holds developer documentation that is quite
-        helpful when trying to understand how Lawnchair works. And as a bonus,
-        we have also moved some community resources that are relevant to the
-        Lawnchair project as a whole.
-      </p>
+      <section id="community">
+        <h2 id="new-docs-website">
+          New docs website <span>For those that actually read these</span>
+        </h2>
+        <figure class="standalone">
+          <picture>
+            <source
+                srcset="/images/blog-lawnchair-16/webp/new-docs-website.webp"
+                type="image/webp"
+            />
+            <img
+                alt="Preview of the newly launched Lawnchair documentation homepage."
+                loading="lazy"
+                src="/images/blog-lawnchair-16/new-docs-website.png"
+                width="1080"
+            />
+          </picture>
+        </figure>
+        <p>
+          If you haven&rsquo;t checked our website for a while, well,
+          that&rsquo;s a shame. Try looking at it now, as you might see a new
+          link in the header linking to something&hellip;
+        </p>
+        <p>
+          To cut to the chase, we now have actual documentation for Lawnchair!
+          No need to hunt in Telegram, Discord, or whatever obscure forum for
+          answers to common questions when you can just search our docs
+          directly.
+        </p>
+        <p>
+          <a
+              class="fancy-link primary"
+              data-statelayer
+              href="https://docs.lawnchair.app"
+          >
+            <img
+                alt=""
+                aria-hidden="true"
+                class="dark-invert"
+                height="24"
+                loading="lazy"
+                src="/images/wiki.svg"
+            />
+            <span>View our docs</span></a
+          >
+        </p>
+        <p>
+          The docs website also holds developer documentation that is quite
+          helpful when trying to understand how Lawnchair works. And as a bonus,
+          we have also moved some community resources that are relevant to the
+          Lawnchair project as a whole.
+        </p>
 
-      <h2 id="lawnicons">
-        Lawnicons <span>Eleven thousand icons and more</span>
-      </h2>
-      <figure class="gallery">
-        <ul>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="/images/blog-lawnchair-16/webp/lawnicons-app.webp"
-              />
-              <img
-                      src="/images/blog-lawnchair-16/lawnicons-app.png"
-                      alt="Lawnicons application showcasing themed icon designs."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-          <li>
-            <picture>
-              <source
-                      type="image/webp"
-                      srcset="
+        <h2 id="lawnicons">
+          Lawnicons <span>Eleven thousand icons and more</span>
+        </h2>
+        <figure class="gallery">
+          <ul>
+            <li>
+              <picture>
+                <source
+                    srcset="/images/blog-lawnchair-16/webp/lawnicons-app.webp"
+                    type="image/webp"
+                />
+                <img
+                    alt="Lawnicons application showcasing themed icon designs."
+                    height="auto"
+                    loading="lazy"
+                    src="/images/blog-lawnchair-16/lawnicons-app.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+            <li>
+              <picture>
+                <source
+                    srcset="
                     /images/blog-lawnchair-16/webp/lawnicons-dashboard.webp
                   "
-              />
-              <img
-                      src="/images/blog-lawnchair-16/lawnicons-dashboard.png"
-                      alt="Lawnicons icon request dashboard highlighting community demand metrics."
-                      height="auto"
-                      width="1080"
-                      loading="lazy"
-              />
-            </picture>
-          </li>
-        </ul>
-      </figure>
-      <p>
-        To repeat our sentiment from last time, Lawnchair doesn&rsquo;t exist
-        in a vacuum.
-      </p>
-      <p>
-        Thanks to our core Lawnicons maintainer <a href="https://github.com/x9136">x9136</a>, alongside community
-        contributions, we now have over 10,000 icons in the current release! A
-        new release is also coming quite soon, bringing the total number to
-        11,000 icons.
-      </p>
-      <p>
-        Quite a lot compared to last year&rsquo;s 7,000 icons, which means
-        that many more people will now have a complete icon set to work with!
-      </p>
-      <p>
-        Alongside this, the icon request dashboard has been significantly
-        improved and overhauled, with much more data regarding user requests
-        to help us see which icons need to be prioritized. And for
-        contributors wanting to help with Lawnicons, we&rsquo;ve also
-        developed a bot to automatically check reviews to ensure strict
-        quality standards.
-      </p>
-      <p>
-        If you didn&rsquo;t get the message, try Lawnicons! And hey, if you
-        love the icons here and wish to support them, why not donate to the
-        project?
-      </p>
-      <ul class="fancy-links">
-        <li>
-          <a
-                  class="fancy-link primary"
-                  href="https://github.com/LawnchairLauncher/lawnicons/#download"
-                  data-statelayer
-          >
-            <img
-                    class="dark-invert"
-                    src="/images/download.svg"
-                    alt=""
-                    aria-hidden="true"
-                    height="24"
+                    type="image/webp"
+                />
+                <img
+                    alt="Lawnicons icon request dashboard highlighting community demand metrics."
+                    height="auto"
                     loading="lazy"
-            />
-            <span>Download Lawnicons</span></a
-          >
-        </li>
-        <li>
-          <a
-                  class="fancy-link secondary"
-                  href="https://opencollective.com/lawnchair/projects/lawnicons"
-          >
-            <img
-                    class="dark-invert"
-                    src="/images/opencollective.svg"
-                    alt=""
-                    aria-hidden="true"
-                    height="24"
-                    loading="lazy"
-            />
-            <span>Donate on Open Collective</span></a
-          >
-        </li>
-      </ul>
-
-      <h2 id="a-note-on-contributions">
-        A note on contributions
-        <span>Sustainability, project quality, and the way forward</span>
-      </h2>
-      <p>
-        As Lawnchair continues to grow over time, we&#39;ve seen a significant
-        increase in community involvement, especially in both our issues and
-        pull requests. We&#39;re quite thankful for this activity, as we have
-        struggled historically with attracting contributors due to the
-        complexity of the Lawnchair project.
-      </p>
-      <p>
-        However, we&#39;d also like to take this opportunity to emphasize that
-        more contributions do not necessarily mean better contributions.
-      </p>
-      <p>
-        In line with this, we&#39;ve published our contribution quality guidelines
-        to make our expectations clearer, and we encourage everyone to read
-        them before submitting issues or pull requests.
-      </p>
-      <p>
-        <a
+                    src="/images/blog-lawnchair-16/lawnicons-dashboard.png"
+                    width="1080"
+                />
+              </picture>
+            </li>
+          </ul>
+        </figure>
+        <p>
+          To repeat our sentiment from last time, Lawnchair doesn&rsquo;t exist
+          in a vacuum.
+        </p>
+        <p>
+          Thanks to our core Lawnicons maintainer <a href="https://github.com/x9136">x9136</a>, alongside community
+          contributions, we now have over 10,000 icons in the current release! A
+          new release is also coming quite soon, bringing the total number to
+          11,000 icons.
+        </p>
+        <p>
+          Quite a lot compared to last year&rsquo;s 7,000 icons, which means
+          that many more people will now have a complete icon set to work with!
+        </p>
+        <p>
+          Alongside this, the icon request dashboard has been significantly
+          improved and overhauled, with much more data regarding user requests
+          to help us see which icons need to be prioritized. And for
+          contributors wanting to help with Lawnicons, we&rsquo;ve also
+          developed a bot to automatically check reviews to ensure strict
+          quality standards.
+        </p>
+        <p>
+          If you didn&rsquo;t get the message, try Lawnicons! And hey, if you
+          love the icons here and wish to support them, why not donate to the
+          project?
+        </p>
+        <ul class="fancy-links">
+          <li>
+            <a
                 class="fancy-link primary"
-                href="https://docs.lawnchair.app/community/about/quality-guidelines"
                 data-statelayer
-        >
-          <img
-                  class="dark-invert"
-                  src="/images/wiki.svg"
+                href="https://github.com/LawnchairLauncher/lawnicons/#download"
+            >
+              <img
                   alt=""
                   aria-hidden="true"
+                  class="dark-invert"
                   height="24"
                   loading="lazy"
-          />
-          <span>Read our contribution quality guidelines</span></a
-        >
-      </p>
-      <p>
-        We appreciate everyone who takes the time to contribute responsibly
-        and help make Lawnchair better!
-      </p>
+                  src="/images/download.svg"
+              />
+              <span>Download Lawnicons</span></a
+            >
+          </li>
+          <li>
+            <a
+                class="fancy-link secondary"
+                href="https://opencollective.com/lawnchair/projects/lawnicons"
+            >
+              <img
+                  alt=""
+                  aria-hidden="true"
+                  class="dark-invert"
+                  height="24"
+                  loading="lazy"
+                  src="/images/opencollective.svg"
+              />
+              <span>Donate on Open Collective</span></a
+            >
+          </li>
+        </ul>
 
-      <h2 id="thanks-to-the-community">
-        Thanks to the community <span>Wow, so many people!</span>
-      </h2>
-      <p>
-        On a lighter note, we would like to thank basically everyone who has
-        contributed to Lawnchair for this release.
-      </p>
-      <p>This includes those who submitted pull requests:</p>
-      <p>
-        @AnkitK-NITB, @VBansal99, @Z6K57P, @Exaper, @strangr, @noahpro99,
-        @Mattwmaster58, @wellorbetter, @maxrios, @SARRAF-5757, @Julian-Florez,
-        @nikitawootten, @LuMarans30, @JamzumSum, @x-JOC, @abgolor, @brghena,
-        @mvanhorn, @pvolkov, @MuonChaser, @alesimula, @nullbytepl,
-        @JediRhymeTrix, @nyxiereal, @wized2, @zamyatinmn, @foXaCe,
-        @dperezruanova, @jetersen, @R05P0, @caizhixing, @defsix, @steven-ahfu,
-        @JaxonWright, @SEED264, @Longbatman09, @steinyanaa, @tobiasge,
-        @ibrahim-iqbal, @CherryPerry, @augnustin, @brm-src, @sanicki,
-        @burdulixda, @alicodezx, @Idogun-Success-Omokhagbor, @mihcox
-      </p>
-      <p>Those who donated to the project:</p>
-      <p>
-        <object type="image/svg+xml" data="https://opencollective.com/lawnchair/tiers/backer.svg?avatarHeight=36&width=600&button=false" aria-label="List of Lawnchair backers"></object>
-        <object type="image/svg+xml" data="https://opencollective.com/lawnchair/tiers/lawnchair-supporter.svg?avatarHeight=36&width=600&button=false" aria-label="List of Lawnchair supporters"></object>
-      </p>
-      <p>And also those who have contributed to Lawnicons:</p>
-      <p>
-        @aahspaghetticode, @Agroqirax, @airon-main, @alr86, @Ashton20271,
-        @asrieldashie, @ayyyyano, @ChouChiu, @diredocks, @DivusVir, @gezimos,
-        @Hamster45105, @I21b, @ImreBoersma, @Jonas8274, @JustJoy122,
-        @krishnanunnir, @L1oly, @laurenstuerk, @LowBudgetReference,
-        @MagicDippyEgg, @majakk, @mattague, @mcbabo, @MrLunchbox75, @NECOtype,
-        @NickMihal, @Npepperlinux, @nugraha-abd, @omaawr, @owen-59,
-        @PablCendrero8310, @PalmForest0, @pixloen, @ralf401, @sadorowo,
-        @ScaredPenguinXXL, @shapeshed, @ShiinaShy, @StSav012, @TaivasJumala,
-        @TechniKris, @thevioletto, @TymekV, @ukriu, @Wersewrims, @yrto,
-        @zeldrisho, @Zoomll
-      </p>
-      <p>
-        We might not have mentioned everyone here, but we appreciate all the
-        effort you have put into the Lawnchair project as a whole.
-      </p>
-    </section>
+        <h2 id="a-note-on-contributions">
+          A note on contributions
+          <span>Sustainability, project quality, and the way forward</span>
+        </h2>
+        <p>
+          As Lawnchair continues to grow over time, we&#39;ve seen a significant
+          increase in community involvement, especially in both our issues and
+          pull requests. We&#39;re quite thankful for this activity, as we have
+          struggled historically with attracting contributors due to the
+          complexity of the Lawnchair project.
+        </p>
+        <p>
+          However, we&#39;d also like to take this opportunity to emphasize that
+          more contributions do not necessarily mean better contributions.
+        </p>
+        <p>
+          In line with this, we&#39;ve published our contribution quality guidelines
+          to make our expectations clearer, and we encourage everyone to read
+          them before submitting issues or pull requests.
+        </p>
+        <p>
+          <a
+              class="fancy-link primary"
+              data-statelayer
+              href="https://docs.lawnchair.app/community/about/quality-guidelines"
+          >
+            <img
+                alt=""
+                aria-hidden="true"
+                class="dark-invert"
+                height="24"
+                loading="lazy"
+                src="/images/wiki.svg"
+            />
+            <span>Read our contribution quality guidelines</span></a
+          >
+        </p>
+        <p>
+          We appreciate everyone who takes the time to contribute responsibly
+          and help make Lawnchair better!
+        </p>
 
-    <section>
-      <h2 id="afterword">Afterword</h2>
-      <p>Okay, this was a lot compared to the previous releases.</p>
-      <p>Like genuinely.</p>
-      <p>
-        Lawnchair has come a long way, especially as we picked up the pace
-        last year and resumed a more active release cycle. Not only did we
-        manage to release this in less than a year, but we&#39;ve also seen
-        the community grow, with more people getting involved! It&#39;s quite
-        encouraging to see that the project is still alive, despite all the
-        changes, challenges, and hiatuses we&#39;ve experienced over the past
-        nine years.
-      </p>
-      <p>
-        And yes, before you ask, this doesn&#39;t mean that the project is
-        finished. This is a beta build, after all, and there is no real
-        &quot;finish line&quot; when it comes to open-source development.
-        Since this is volunteer work, we can&#39;t make promises about
-        specific features or timelines. Nevertheless, we&#39;ll continue doing
-        our best to make Lawnchair better in the years to come while taking
-        your feedback into account.
-      </p>
-      <p>
-        To everyone who contributed code, reported issues, tested Nightly
-        builds, made icons, helped other users, contributed translations,
-        donated to the project, or simply continued using Lawnchair: thank
-        you.
-      </p>
-      <p>This project wouldn&#39;t be where it is today without you.</p>
-      <p>Here&#39;s to what&#39;s next!</p>
-      <p>&mdash; <a href="https://thesuperdragon.com">TheSuperDragon</a>, from the Lawnchair team</p>
-    </section>
-  </article>
+        <h2 id="thanks-to-the-community">
+          Thanks to the community <span>Wow, so many people!</span>
+        </h2>
+        <p>
+          On a lighter note, we would like to thank basically everyone who has
+          contributed to Lawnchair for this release.
+        </p>
+        <p>This includes those who submitted pull requests:</p>
+        <p>
+          @AnkitK-NITB, @VBansal99, @Z6K57P, @Exaper, @strangr, @noahpro99,
+          @Mattwmaster58, @wellorbetter, @maxrios, @SARRAF-5757, @Julian-Florez,
+          @nikitawootten, @LuMarans30, @JamzumSum, @x-JOC, @abgolor, @brghena,
+          @mvanhorn, @pvolkov, @MuonChaser, @alesimula, @nullbytepl,
+          @JediRhymeTrix, @nyxiereal, @wized2, @zamyatinmn, @foXaCe,
+          @dperezruanova, @jetersen, @R05P0, @caizhixing, @defsix, @steven-ahfu,
+          @JaxonWright, @SEED264, @Longbatman09, @steinyanaa, @tobiasge,
+          @ibrahim-iqbal, @CherryPerry, @augnustin, @brm-src, @sanicki,
+          @burdulixda, @alicodezx, @Idogun-Success-Omokhagbor, @mihcox
+        </p>
+        <p>Those who donated to the project:</p>
+        <p>
+          <object aria-label="List of Lawnchair backers"
+                  data="https://opencollective.com/lawnchair/tiers/backer.svg?avatarHeight=36&width=600&button=false"
+                  type="image/svg+xml"></object>
+          <object aria-label="List of Lawnchair supporters"
+                  data="https://opencollective.com/lawnchair/tiers/lawnchair-supporter.svg?avatarHeight=36&width=600&button=false"
+                  type="image/svg+xml"></object>
+        </p>
+        <p>And also those who have contributed to Lawnicons:</p>
+        <p>
+          @aahspaghetticode, @Agroqirax, @airon-main, @alr86, @Ashton20271,
+          @asrieldashie, @ayyyyano, @ChouChiu, @diredocks, @DivusVir, @gezimos,
+          @Hamster45105, @I21b, @ImreBoersma, @Jonas8274, @JustJoy122,
+          @krishnanunnir, @L1oly, @laurenstuerk, @LowBudgetReference,
+          @MagicDippyEgg, @majakk, @mattague, @mcbabo, @MrLunchbox75, @NECOtype,
+          @NickMihal, @Npepperlinux, @nugraha-abd, @omaawr, @owen-59,
+          @PablCendrero8310, @PalmForest0, @pixloen, @ralf401, @sadorowo,
+          @ScaredPenguinXXL, @shapeshed, @ShiinaShy, @StSav012, @TaivasJumala,
+          @TechniKris, @thevioletto, @TymekV, @ukriu, @Wersewrims, @yrto,
+          @zeldrisho, @Zoomll
+        </p>
+        <p>
+          We might not have mentioned everyone here, but we appreciate all the
+          effort you have put into the Lawnchair project as a whole.
+        </p>
+      </section>
+
+      <section>
+        <h2 id="afterword">Afterword</h2>
+        <p>Okay, this was a lot compared to the previous releases.</p>
+        <p>Like genuinely.</p>
+        <p>
+          Lawnchair has come a long way, especially as we picked up the pace
+          last year and resumed a more active release cycle. Not only did we
+          manage to release this in less than a year, but we&#39;ve also seen
+          the community grow, with more people getting involved! It&#39;s quite
+          encouraging to see that the project is still alive, despite all the
+          changes, challenges, and hiatuses we&#39;ve experienced over the past
+          nine years.
+        </p>
+        <p>
+          And yes, before you ask, this doesn&#39;t mean that the project is
+          finished. This is a beta build, after all, and there is no real
+          &quot;finish line&quot; when it comes to open-source development.
+          Since this is volunteer work, we can&#39;t make promises about
+          specific features or timelines. Nevertheless, we&#39;ll continue doing
+          our best to make Lawnchair better in the years to come while taking
+          your feedback into account.
+        </p>
+        <p>
+          To everyone who contributed code, reported issues, tested Nightly
+          builds, made icons, helped other users, contributed translations,
+          donated to the project, or simply continued using Lawnchair: thank
+          you.
+        </p>
+        <p>This project wouldn&#39;t be where it is today without you.</p>
+        <p>Here&#39;s to what&#39;s next!</p>
+        <p>&mdash; <a href="https://thesuperdragon.com">TheSuperDragon</a>, from the Lawnchair team</p>
+      </section>
+    </article>
   </div>
 </main>
 <footer>
@@ -1672,7 +1680,8 @@
 
 <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 <noscript>
-  <img alt="" role="presentation" referrerpolicy="no-referrer-when-downgrade" src="https://queue.simpleanalyticscdn.com/noscript.gif"/>
+  <img alt="" referrerpolicy="no-referrer-when-downgrade" role="presentation"
+       src="https://queue.simpleanalyticscdn.com/noscript.gif" />
 </noscript>
 </body>
 </html>
