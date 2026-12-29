@@ -1,0 +1,20 @@
+{
+    $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+    extends: [
+        'config:recommended',
+        'helpers:pinGitHubActionDigests',
+    ],
+    labels: [
+        'dependencies',
+    ],
+    packageRules: [
+        // Enable auto-merge for minor/patch updates.
+        {
+            matchUpdateTypes: [
+                'minor',
+                'patch',
+            ],
+            automerge: true,
+        },
+    ],
+}
